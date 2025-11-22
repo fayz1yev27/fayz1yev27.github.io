@@ -1,0 +1,20 @@
+body {
+	background-color: royalblue;
+	color: white;
+	font-size: 20px;
+}
+
+img {
+	width: 500px;
+	height: 350px;
+}
+span {
+	color: yellow;
+}
+
+h1, h2 {
+	color: lightgreen;
+}
+.moods {
+	display: flex;
+}
